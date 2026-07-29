@@ -1,11 +1,11 @@
-name: "Solicitar un ajuste"
+name: "🔧 Solicitar un ajuste"
 description: "Propón un cambio sobre una función existente."
-title: "[Ajuste]: "
+title: "[🔧 Ajuste]: "
 body:
   - type: input
     id: area
     attributes:
-      label: "Área o módulo"
+      label: "📍 Área o módulo"
       placeholder: "Ejemplo: mapa, ficha predial o API"
     validations:
       required: true
@@ -13,7 +13,7 @@ body:
   - type: textarea
     id: situacion_actual
     attributes:
-      label: "Situación actual"
+      label: "📌 Situación actual"
       placeholder: "Describe cómo funciona actualmente."
     validations:
       required: true
@@ -21,7 +21,7 @@ body:
   - type: textarea
     id: ajuste
     attributes:
-      label: "Ajuste solicitado"
+      label: "🔧 Ajuste solicitado"
       placeholder: "Describe el cambio que se necesita."
     validations:
       required: true
@@ -29,7 +29,7 @@ body:
   - type: textarea
     id: resultado
     attributes:
-      label: "Resultado esperado"
+      label: "✅ Resultado esperado"
       placeholder: "Explica cómo debería funcionar después del ajuste."
     validations:
       required: true
