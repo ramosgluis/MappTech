@@ -1,0 +1,117 @@
+name: "Reportar una tarea, bug o ajuste"
+description: "Propón una tarea nueva, informa un error o solicita un ajuste."
+title: "[Reporte]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudarnos a mejorar MappTech. Completa la información aplicable para que el reporte pueda entenderse, priorizarse y verificarse.
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: "Tipo de reporte"
+      description: "Selecciona la opción que mejor describe la solicitud."
+      options:
+        - "Tarea nueva"
+        - "Bug"
+        - "Ajuste"
+    validations:
+      required: true
+
+  - type: input
+    id: area
+    attributes:
+      label: "Área o módulo"
+      description: "Indica dónde se necesita el cambio o dónde ocurre el problema."
+      placeholder: "Ejemplo: autenticación, mapa, ficha predial o API"
+    validations:
+      required: true
+
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: "Descripción"
+      description: "Explica claramente la necesidad o el problema y por qué debe atenderse."
+      placeholder: "Describe el contexto, las personas afectadas y el impacto."
+    validations:
+      required: true
+
+  - type: textarea
+    id: comportamiento_actual
+    attributes:
+      label: "Comportamiento actual"
+      description: "Para bugs o ajustes, explica qué sucede actualmente."
+      placeholder: "Indica el resultado observado, incluidos los mensajes de error."
+
+  - type: textarea
+    id: resultado_esperado
+    attributes:
+      label: "Resultado esperado"
+      description: "Describe cómo debería funcionar o cuál debería ser el resultado final."
+      placeholder: "Al finalizar, el sistema debería..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: pasos
+    attributes:
+      label: "Pasos para reproducir"
+      description: "Si reportas un bug, enumera los pasos mínimos para observarlo."
+      placeholder: |
+        1. Ir a...
+        2. Seleccionar...
+        3. Observar...
+
+  - type: textarea
+    id: criterios
+    attributes:
+      label: "Criterios de aceptación"
+      description: "Indica las condiciones verificables que deben cumplirse para cerrar el reporte."
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: prioridad
+    attributes:
+      label: "Prioridad sugerida"
+      description: "Valora la urgencia según el impacto para las personas usuarias o la operación."
+      options:
+        - "Baja: mejora conveniente, sin impacto operativo"
+        - "Media: afecta parcialmente el trabajo"
+        - "Alta: bloquea una función importante"
+        - "Crítica: impide operar o compromete datos o seguridad"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "Versión o entorno"
+      description: "Si aplica, indica la versión, rama, navegador, dispositivo o ambiente."
+      placeholder: "Ejemplo: producción, main, Chrome 126 o Android 15"
+
+  - type: upload
+    id: evidencia
+    attributes:
+      label: "Evidencia"
+      description: "Adjunta capturas, videos, archivos o registros que ayuden a entender el reporte. No incluyas datos sensibles."
+
+  - type: textarea
+    id: informacion_adicional
+    attributes:
+      label: "Información adicional"
+      description: "Agrega dependencias, restricciones, referencias o cualquier otro dato relevante."
+
+  - type: checkboxes
+    id: verificacion
+    attributes:
+      label: "Verificación"
+      options:
+        - label: "Busqué reportes existentes y no encontré uno que describa lo mismo."
+          required: true
+        - label: "Revisé el contenido y no incluí contraseñas, llaves, datos personales ni otra información sensible."
+          required: true
